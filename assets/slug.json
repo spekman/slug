@@ -1,0 +1,69 @@
+{
+  "skeleton": {
+    "spine": "3.8.75",
+    "width": 32,
+    "height": 32
+  },
+  "bones": [
+    { "name": "root", "x": 0, "y": 0 },
+    { "name": "bone1", "parent": "root", "x": 0, "y": 0, "length": 32 },
+    { "name": "bone2", "parent": "bone1", "x": 32, "y": 0, "length": 32 }
+  ],
+  "slots": [
+    { "name": "slot1", "bone": "bone1", "attachment": "segment" },
+    { "name": "slot2", "bone": "bone2", "attachment": "segment" }
+  ],
+  "skins": {
+    "default": {
+      "slot1": {
+        "segment": {
+          "type": "region",
+          "x": 16,
+          "y": 0,
+          "width": 32,
+          "height": 32,
+          "color": "ffffffff"
+        }
+      },
+      "slot2": {
+        "segment": {
+          "type": "region",
+          "x": 16,
+          "y": 0,
+          "width": 32,
+          "height": 32,
+          "color": "ffffffff"
+        }
+      }
+    }
+  },
+  "animations": {
+    "idle": { 
+      "bones": {},
+      "duration": 1.0
+    },
+    "walk": {
+      "bones": {
+        "bone1": {
+          "rotate": [
+            { "time": 0, "value": 0 },
+            { "time": 0.25, "value": 10 },
+            { "time": 0.5, "value": 0 },
+            { "time": 0.75, "value": -10 },
+            { "time": 1.0, "value": 0 }
+          ]
+        },
+        "bone2": {
+          "rotate": [
+            { "time": 0, "value": -5 },
+            { "time": 0.25, "value": 5 },
+            { "time": 0.5, "value": -5 },
+            { "time": 0.75, "value": 5 },
+            { "time": 1.0, "value": -5 }
+          ]
+        }
+      },
+      "duration": 1.0
+    }
+  }
+}
